@@ -1,0 +1,42 @@
+/* Full-window canvas, dawn-dark page behind it, no scrollbars ever. */
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  overflow: hidden;
+  background: #14263e;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+#sky {
+  position: fixed;
+  inset: 0;
+  display: block;
+  cursor: crosshair;
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+#fallback {
+  position: fixed;
+  inset: 0;
+  display: grid;
+  place-content: center;
+  text-align: center;
+  color: #fdf6e3;
+  z-index: -1;
+}
+
+#fallback h1 {
+  font-family: Georgia, serif;
+  font-size: 3rem;
+  margin: 0 0 0.5rem;
+}
+
+#fallback p {
+  color: #bcd8ee;
+  margin: 0;
+  max-width: 34rem;
+  padding: 0 1rem;
+}
